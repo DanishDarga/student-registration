@@ -43,15 +43,15 @@ const Navbar = () => {
             ) : (
               <>
                 <li className="nav-item dropdown">
-                  <a
+                  <button
                     className="nav-link dropdown-toggle"
-                    href="#"
+                    type="button"
                     role="button"
                     data-bs-toggle="dropdown"
                     aria-expanded="false"
                   >
                     Login
-                  </a>
+                  </button>
                   <ul className="dropdown-menu dropdown-menu-end">
                     <li>
                       <Link className="dropdown-item" to="/login/student">
@@ -66,15 +66,15 @@ const Navbar = () => {
                   </ul>
                 </li>
                 <li className="nav-item dropdown">
-                  <a
+                  <button
                     className="nav-link dropdown-toggle"
-                    href="#"
+                    type="button"
                     role="button"
                     data-bs-toggle="dropdown"
                     aria-expanded="false"
                   >
                     Register
-                  </a>
+                  </button>
                   <ul className="dropdown-menu dropdown-menu-end">
                     <li>
                       <Link className="dropdown-item" to="/register/student">
