@@ -46,7 +46,6 @@ const Navbar = () => {
                   <button
                     className="nav-link dropdown-toggle"
                     type="button"
-                    role="button"
                     data-bs-toggle="dropdown"
                     aria-expanded="false"
                   >
@@ -69,7 +68,6 @@ const Navbar = () => {
                   <button
                     className="nav-link dropdown-toggle"
                     type="button"
-                    role="button"
                     data-bs-toggle="dropdown"
                     aria-expanded="false"
                   >
