@@ -98,6 +98,23 @@ In production, set `MONGO_URI`, `JWT_SECRET`, `PORT`, and optionally
 `CLIENT_ORIGIN` through the hosting provider's environment settings. Never
 commit `.env` files or database credentials.
 
+### Render
+
+For a service whose root directory is the repository root, use:
+
+- Build command: `npm ci --prefix server && npm ci --prefix client && npm run build --prefix client`
+- Start command: `npm start --prefix server`
+
+Do not append `&& node server.js` to the start command; the server entry point
+is `server/server.js`, and the `start` script already runs it. Set `MONGO_URI`
+and `JWT_SECRET` in the Render environment settings.
+
+If startup reports `querySrv ENOTFOUND _mongodb._tcp.<host>`, MongoDB's SRV
+hostname in `MONGO_URI` cannot be resolved. Copy the current connection string
+from the MongoDB Atlas cluster's **Connect → Drivers** dialog and update
+`MONGO_URI` in Render. Confirm the cluster exists and is running. Atlas network
+access rules are a separate step to check after the hostname resolves.
+
 ## Security
 
 If a database username, password, or JWT secret has been exposed, rotate it
